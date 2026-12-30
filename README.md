@@ -1,2 +1,2 @@
 # King-Of-Swing
- Aset up for Swing
+ A set up for Swing
